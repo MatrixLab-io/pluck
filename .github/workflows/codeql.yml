@@ -38,6 +38,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+      # Must run before init: CodeQL traces later steps under Rosetta, where
+      # Homebrew refuses to install.
+      - name: Generate project
+        if: matrix.language == 'swift'
+        run: |
+          brew install xcodegen
+          xcodegen generate
+
       - uses: github/codeql-action/init@v4
         with:
           languages: ${{ matrix.language }}
@@ -46,10 +54,7 @@ jobs:
 
       - name: Build
         if: matrix.language == 'swift'
-        run: |
-          brew install xcodegen
-          xcodegen generate
-          xcodebuild -scheme Pluck -configuration Debug build
+        run: xcodebuild -scheme Pluck -configuration Debug build
 
       - uses: github/codeql-action/analyze@v4
         with:
