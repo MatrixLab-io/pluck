@@ -1,0 +1,4 @@
+# Default reviewer for every change.
+# Switch to @MatrixLab-io/maintainers once that team exists; GitHub ignores
+# owners it cannot resolve.
+* @ImtiazEpu

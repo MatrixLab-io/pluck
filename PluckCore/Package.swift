@@ -7,6 +7,6 @@ let package = Package(
     products: [.library(name: "PluckCore", targets: ["PluckCore"])],
     targets: [
         .target(name: "PluckCore"),
-        .testTarget(name: "PluckCoreTests", dependencies: ["PluckCore"])
+        .testTarget(name: "PluckCoreTests", dependencies: ["PluckCore"]),
     ]
 )

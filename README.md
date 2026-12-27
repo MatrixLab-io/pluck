@@ -28,6 +28,16 @@ open build/Pluck.app
 
 Run `Scripts/setup-signing.sh` once to sign local builds with a stable identity. Otherwise macOS forgets the Screen Recording permission on every build.
 
+## Limits
+
+- Pre-release: there is no download yet, and nothing can be picked yet.
+- macOS only. There is no server, account or telemetry.
+- Builds made with Command Line Tools leave out the asset and string catalogs.
+
+## Contributing
+
+Read [CONTRIBUTING.md](CONTRIBUTING.md) first: one issue, one branch, one pull request. Everyone is expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md). Report security problems privately, as described in [SECURITY.md](SECURITY.md).
+
 ## License
 
 [MIT](LICENSE)

@@ -1,0 +1,38 @@
+'area: core':
+  - changed-files:
+      - any-glob-to-any-file: 'PluckCore/**'
+'area: app':
+  - changed-files:
+      - any-glob-to-any-file:
+          - 'Pluck/App/**'
+          - 'Pluck/MenuBar/**'
+          - 'Pluck/MainWindow/**'
+          - 'Pluck/Services/**'
+          - 'Pluck/Resources/**'
+'area: picker':
+  - changed-files:
+      - any-glob-to-any-file: 'Pluck/Picker/**'
+'area: palettes':
+  - changed-files:
+      - any-glob-to-any-file: ['Pluck/Palettes/**', 'Pluck/Editor/**']
+'area: contrast':
+  - changed-files:
+      - any-glob-to-any-file: 'Pluck/Contrast/**'
+'area: dock':
+  - changed-files:
+      - any-glob-to-any-file: 'Pluck/Dock/**'
+'area: preferences':
+  - changed-files:
+      - any-glob-to-any-file: 'Pluck/Preferences/**'
+'area: integrations':
+  - changed-files:
+      - any-glob-to-any-file: ['Pluck/Integrations/**', 'Pluck/Export/**']
+'area: design':
+  - changed-files:
+      - any-glob-to-any-file: ['Pluck/DesignSystem/**', 'Pluck/Mock/**', 'docs/mockups/**']
+'area: docs':
+  - changed-files:
+      - any-glob-to-any-file: ['docs/**/*.md', '*.md']
+'area: ci':
+  - changed-files:
+      - any-glob-to-any-file: ['.github/**', 'Scripts/**', 'Config/**', 'project.yml']

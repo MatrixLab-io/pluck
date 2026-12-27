@@ -4,6 +4,8 @@ Extracted from `PROMPT.md` (sections 1, 2, 6 and 7, verbatim). `PROMPT.md` is th
 
 Without full Xcode, use `Scripts/test.sh` and `Scripts/bundle.sh` in place of the `swift test` and `xcodebuild` commands below.
 
+Follow `CONTRIBUTING.md`: each milestone is one issue, one `<type>/<issue>-<description>` branch and one pull request with `Closes #N`. Titles and commits are plain imperative sentences; this replaces the `feat(mN):` format in `PROMPT.md`.
+
 ---
 
 ## 1. Ground rules
